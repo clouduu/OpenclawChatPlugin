@@ -1,0 +1,15 @@
+{
+  "id": "chatbot-browser",
+  "name": "Browser Chatbot Channel",
+  "description": "Browser WebSocket channel for OpenClaw chatbot plugin",
+  "channels": ["chatbot"],
+  "capabilities": {
+    "proactiveMessaging": false,
+    "cronJobs": false
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}

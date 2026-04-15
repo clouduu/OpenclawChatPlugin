@@ -1,0 +1,27 @@
+{
+    "name": "@my/chatbot-plugin",
+    "version": "1.0.0",
+    "type": "module",
+    "openclaw": {
+        "extensions": [
+            "./index.ts"
+        ],
+        "channel": {
+            "id": "chatbot",
+            "label": "Chat Bot",
+            "docsPath": "/channels/chatbot"
+        }
+    },
+    "peerDependencies": {
+        "openclaw": "*"
+    },
+    "dependencies": {
+        "ws": "^8.18.0"
+    },
+    "devDependencies": {
+        "@types/node": "^20.0.0",
+        "@types/ws": "^8.5.0",
+        "openclaw": "^2026.3.13",
+        "typescript": "^5.9.0"
+    }
+}
